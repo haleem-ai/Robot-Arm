@@ -17,9 +17,9 @@
 
 | 3D Digital Twin (Demo Mode) | 3D Digital Twin (Real / Proteus Mode) | Proteus Circuit Simulation |
 | :---: | :---: | :---: |
-| <img src="Media/demo_gui.png" alt="Python 3D Digital Twin - Demo Mode" width="320"/> | <img src="Media/real_gui.png" alt="Python 3D Digital Twin - Real Mode" width="320"/> | <img src="Media/proteus_circuit.png" alt="Proteus Circuit Simulation" width="320"/> |
+| <img src="Python_Demo.png" alt="Python 3D Digital Twin - Demo Mode" width="320"/> | <img src="Python_Main.png" alt="Python 3D Digital Twin - Real Mode" width="320"/> | <img src="Media/Proteus.png" alt="Proteus Circuit Simulation" width="320"/> |
 
-> 🎬 **Simulation Walkthrough Video:** [Watch the 2-Minute Demo on Google Drive](ADD_YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE)
+> 🎬 **Simulation Walkthrough Video:** [Watch the 2-Minute Demo on Google Drive](https://drive.google.com/file/d/12b2IqeJd08E1Jj_lKJWQuBlkKKHLgnHU/view?usp=drive_link)
 ---
 
 ## 📌 Project Overview
